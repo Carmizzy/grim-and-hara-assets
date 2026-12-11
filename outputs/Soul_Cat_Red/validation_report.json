@@ -1,0 +1,35 @@
+{
+  "asset": "Red Soul Cat",
+  "unchanged_source_geometry_and_UV_meshes": 193,
+  "pose_preserved_within": 1e-06,
+  "source_triangles": 371844,
+  "export_meshes": 16,
+  "export_triangles": 371844,
+  "dimensions_m": [
+    0.8398089408874512,
+    2.407026171684265,
+    1.4448397159576416
+  ],
+  "armatures": 0,
+  "UV_meshes": 16,
+  "degenerate_triangles": 0,
+  "eye_vertex_colors_exported": true,
+  "palette_materials_verified": 10,
+  "source_and_export_jaw_motion_passed": true,
+  "mouth_origin_verified": true,
+  "mouth_marker_follows_head": true,
+  "mouth_marker_independent_of_jaw": true,
+  "flame_asset_meshes": 8,
+  "flame_asset_triangles": 10440,
+  "fire_asset_clean_import_passed": true,
+  "preview_nozzle_stays_at_mouth": true,
+  "preview_direction_verified": true,
+  "engine_attack_logic_included": false,
+  "files_sha256": {
+    "Soul_Cat_Red.blend": "fc1972ab9de5aea6a6f9fd77ce9d10f464e7a7c07ce64e0f41406391bd1d438a",
+    "Soul_Cat_Red.glb": "a929a42d7a58cbef2396925be696eb3364d3bfd42f1f8bbd94d783163d35e08c",
+    "Soul_Cat_Red_FireBreath.glb": "519117e4d4789021c258460c15ccd672780d51e1414933f044c10167732b1064",
+    "Soul_Cat_Red_Attack_Preview.blend": "769f5ca22ce863ddbfe5eb2955dc8d9696daace80d4e5fe510ce5858f9828550"
+  },
+  "flame_emission_export_verified": "Orange emission retained after clean GLB import; vertex colors drive base color"
+}

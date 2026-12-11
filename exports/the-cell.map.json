@@ -1,0 +1,1411 @@
+{
+  "schemaVersion": 1,
+  "id": "the-cell",
+  "title": "The Cell",
+  "game": "Grim and Hara",
+  "units": "meters",
+  "coordinateSystem": {
+    "handedness": "right",
+    "up": "+Y",
+    "north": "-Z",
+    "blenderToExport": "[x, z, -y]",
+    "yawConvention": "positive rotation about +Y; same numeric angle as Blender +Z"
+  },
+  "assets": {
+    "visual": "the-cell.glb",
+    "collision": "the-cell-collision.glb"
+  },
+  "bounds": {
+    "arenaRadius": 36.0,
+    "playableRadius": 35.55,
+    "floorY": 0,
+    "ceilingY": 16.9
+  },
+  "player": {
+    "radius": 0.38,
+    "height": 1.75,
+    "speed": 5.2
+  },
+  "collision": {
+    "floor": {
+      "shape": "disk",
+      "radius": 36.0,
+      "y": 0
+    },
+    "boundary": {
+      "shape": "inside_cylinder",
+      "radius": 35.55,
+      "minY": 0,
+      "maxY": 8.68
+    },
+    "obstacles": [
+      {
+        "id": "crate_00",
+        "shape": "box",
+        "center": [
+          -32.012237884391936,
+          0.4517657919458023,
+          12.6093864098576
+        ],
+        "halfExtents": [
+          0.5955331202086751,
+          0.4517657919458023,
+          0.5955331202086751
+        ],
+        "yaw": -2.7083210868112153,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_01",
+        "shape": "box",
+        "center": [
+          -30.47670308761256,
+          0.47113786264206997,
+          13.362468668232944
+        ],
+        "halfExtents": [
+          0.6106718523918125,
+          0.47113786264206997,
+          0.6106718523918125
+        ],
+        "yaw": -2.92719796661761,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_02",
+        "shape": "box",
+        "center": [
+          -30.828635788061426,
+          0.5668683348912996,
+          15.03613033486535
+        ],
+        "halfExtents": [
+          0.6273227198382871,
+          0.5668683348912996,
+          0.6273227198382871
+        ],
+        "yaw": -2.430177926164859,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_03",
+        "shape": "box",
+        "center": [
+          -29.29310099128205,
+          0.5032902774807985,
+          15.789212593240697
+        ],
+        "halfExtents": [
+          0.5283575866146948,
+          0.5032902774807985,
+          0.5283575866146948
+        ],
+        "yaw": -2.836013596006525,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_04",
+        "shape": "box",
+        "center": [
+          -29.645033691730916,
+          0.5066045077667723,
+          17.4628742598731
+        ],
+        "halfExtents": [
+          0.6075880859366798,
+          0.5066045077667723,
+          0.6075880859366798
+        ],
+        "yaw": -2.8275973606818074,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_05",
+        "shape": "box",
+        "center": [
+          29.645033691730916,
+          0.6097343572605858,
+          17.462874259873104
+        ],
+        "halfExtents": [
+          0.6083737669627726,
+          0.6097343572605858,
+          0.6083737669627726
+        ],
+        "yaw": -0.7361228878702413,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_06",
+        "shape": "box",
+        "center": [
+          29.29310099128205,
+          0.5133377763466798,
+          15.7892125932407
+        ],
+        "halfExtents": [
+          0.557740154580073,
+          0.5133377763466798,
+          0.557740154580073
+        ],
+        "yaw": -0.6824874604659559,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_07",
+        "shape": "box",
+        "center": [
+          30.828635788061426,
+          0.5466051740465196,
+          15.036130334865353
+        ],
+        "halfExtents": [
+          0.6226421300455689,
+          0.5466051740465196,
+          0.6226421300455689
+        ],
+        "yaw": -0.4157794350561361,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_08",
+        "shape": "box",
+        "center": [
+          30.47670308761256,
+          0.5134335224102765,
+          13.362468668232948
+        ],
+        "halfExtents": [
+          0.6020949958481098,
+          0.5134335224102765,
+          0.6020949958481098
+        ],
+        "yaw": -0.16237663884007658,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_09",
+        "shape": "box",
+        "center": [
+          32.012237884391936,
+          0.4978110997768368,
+          12.609386409857603
+        ],
+        "halfExtents": [
+          0.5481714326951208,
+          0.4978110997768368,
+          0.5481714326951208
+        ],
+        "yaw": -0.4648216650429477,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_10",
+        "shape": "box",
+        "center": [
+          32.81384401386377,
+          0.5414373254884615,
+          -10.345609746835455
+        ],
+        "halfExtents": [
+          0.4919422204414942,
+          0.5414373254884615,
+          0.4919422204414942
+        ],
+        "yaw": 0.2049293467821321,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_11",
+        "shape": "box",
+        "center": [
+          31.334582065457163,
+          0.5671586870004006,
+          -11.20397102741391
+        ],
+        "halfExtents": [
+          0.5754572546652916,
+          0.5671586870004006,
+          0.5754572546652916
+        ],
+        "yaw": 0.2133974443474272,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_12",
+        "shape": "box",
+        "center": [
+          31.802406211640807,
+          0.48229569491253993,
+          -12.849006154165782
+        ],
+        "halfExtents": [
+          0.5362327572022029,
+          0.48229569491253993,
+          0.5362327572022029
+        ],
+        "yaw": 0.5917491643151203,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_13",
+        "shape": "box",
+        "center": [
+          30.323144263234198,
+          0.533601422748468,
+          -13.707367434744238
+        ],
+        "halfExtents": [
+          0.5421729972401809,
+          0.533601422748468,
+          0.5421729972401809
+        ],
+        "yaw": 0.2660064695543911,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_14",
+        "shape": "box",
+        "center": [
+          30.790968409417847,
+          0.46145631780386676,
+          -15.352402561496108
+        ],
+        "halfExtents": [
+          0.6454974242295504,
+          0.46145631780386676,
+          0.6454974242295504
+        ],
+        "yaw": 0.10676327557385695,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_15",
+        "shape": "box",
+        "center": [
+          -26.926167899266908,
+          0.5791978308614589,
+          -21.418718034945233
+        ],
+        "halfExtents": [
+          0.666147030609421,
+          0.5791978308614589,
+          0.666147030609421
+        ],
+        "yaw": 2.338537851461397,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_16",
+        "shape": "box",
+        "center": [
+          -26.810588867769624,
+          0.5542110357229943,
+          -19.71236476335164
+        ],
+        "halfExtents": [
+          0.46766339795096146,
+          0.5542110357229943,
+          0.46766339795096146
+        ],
+        "yaw": 2.410476776577191,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_17",
+        "shape": "box",
+        "center": [
+          -28.435988738637924,
+          0.5998110987850347,
+          -19.18031658904662
+        ],
+        "halfExtents": [
+          0.6638216784051332,
+          0.5998110987850347,
+          0.6638216784051332
+        ],
+        "yaw": 2.5739390198017613,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_18",
+        "shape": "box",
+        "center": [
+          -28.32040970714064,
+          0.4745918727592447,
+          -17.47396331745303
+        ],
+        "halfExtents": [
+          0.6290946394980017,
+          0.4745918727592447,
+          0.6290946394980017
+        ],
+        "yaw": 2.675464661189019,
+        "layer": "solid"
+      },
+      {
+        "id": "crate_19",
+        "shape": "box",
+        "center": [
+          -29.94580957800894,
+          0.43071704362989,
+          -16.941915143148005
+        ],
+        "halfExtents": [
+          0.5091630032739896,
+          0.43071704362989,
+          0.5091630032739896
+        ],
+        "yaw": 2.7868432645289647,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_00",
+        "shape": "cylinder",
+        "center": [
+          33.739013645871125,
+          1.7,
+          -6.711107077354812
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_01",
+        "shape": "cylinder",
+        "center": [
+          19.11161601587432,
+          1.7,
+          -28.602554663207556
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_02",
+        "shape": "cylinder",
+        "center": [
+          -6.71110707735481,
+          1.7,
+          -33.739013645871125
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_03",
+        "shape": "cylinder",
+        "center": [
+          -28.60255466320756,
+          1.7,
+          -19.111616015874315
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_04",
+        "shape": "cylinder",
+        "center": [
+          -33.739013645871125,
+          1.7,
+          6.711107077354815
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_05",
+        "shape": "cylinder",
+        "center": [
+          -19.111616015874315,
+          1.7,
+          28.602554663207556
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_06",
+        "shape": "cylinder",
+        "center": [
+          6.711107077354813,
+          1.7,
+          33.739013645871125
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      },
+      {
+        "id": "cage_07",
+        "shape": "cylinder",
+        "center": [
+          28.602554663207556,
+          1.7,
+          19.111616015874315
+        ],
+        "radius": 0.66,
+        "height": 3.4,
+        "layer": "solid"
+      }
+    ]
+  },
+  "markers": [
+    {
+      "id": "player_start",
+      "kind": "player",
+      "position": [
+        0,
+        0,
+        19
+      ],
+      "forward": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "entry_gate",
+      "kind": "gate",
+      "position": [
+        0,
+        0,
+        35.7
+      ],
+      "forward": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "training_center",
+      "kind": "trigger",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "radius": 5.7
+    },
+    {
+      "id": "reset_station",
+      "kind": "trigger",
+      "position": [
+        -20,
+        0,
+        22
+      ],
+      "radius": 1.6
+    },
+    {
+      "id": "enemy_00",
+      "position": [
+        33.0,
+        0,
+        -0.0
+      ],
+      "forward": [
+        -1.0,
+        0,
+        0.0
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_01",
+      "position": [
+        23.3345,
+        0,
+        -23.3345
+      ],
+      "forward": [
+        -0.7071,
+        0,
+        0.7071
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_02",
+      "position": [
+        0.0,
+        0,
+        -33.0
+      ],
+      "forward": [
+        -0.0,
+        0,
+        1.0
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_03",
+      "position": [
+        -23.3345,
+        0,
+        -23.3345
+      ],
+      "forward": [
+        0.7071,
+        0,
+        0.7071
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_04",
+      "position": [
+        -33.0,
+        0,
+        -0.0
+      ],
+      "forward": [
+        1.0,
+        0,
+        0.0
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_05",
+      "position": [
+        -23.3345,
+        0,
+        23.3345
+      ],
+      "forward": [
+        0.7071,
+        0,
+        -0.7071
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_06",
+      "position": [
+        -0.0,
+        0,
+        33.0
+      ],
+      "forward": [
+        0.0,
+        0,
+        -1.0
+      ],
+      "kind": "enemy"
+    },
+    {
+      "id": "enemy_07",
+      "position": [
+        23.3345,
+        0,
+        23.3345
+      ],
+      "forward": [
+        -0.7071,
+        0,
+        -0.7071
+      ],
+      "kind": "enemy"
+    }
+  ],
+  "lights": [
+    {
+      "id": "TorchLight_00",
+      "position": [
+        34.7554,
+        3.35,
+        -2.278
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_01",
+      "position": [
+        34.1608,
+        3.35,
+        -6.795
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_02",
+      "position": [
+        32.9816,
+        3.35,
+        -11.1957
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_03",
+      "position": [
+        31.2381,
+        3.35,
+        -15.4049
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_04",
+      "position": [
+        28.9601,
+        3.35,
+        -19.3505
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_05",
+      "position": [
+        26.1866,
+        3.35,
+        -22.965
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_06",
+      "position": [
+        22.965,
+        3.35,
+        -26.1866
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_07",
+      "position": [
+        19.3505,
+        3.35,
+        -28.9601
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_08",
+      "position": [
+        15.4049,
+        3.35,
+        -31.2381
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_09",
+      "position": [
+        11.1957,
+        3.35,
+        -32.9816
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_10",
+      "position": [
+        6.795,
+        3.35,
+        -34.1608
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_11",
+      "position": [
+        2.278,
+        3.35,
+        -34.7554
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_12",
+      "position": [
+        -2.278,
+        3.35,
+        -34.7554
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_13",
+      "position": [
+        -6.795,
+        3.35,
+        -34.1608
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_14",
+      "position": [
+        -11.1957,
+        3.35,
+        -32.9816
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_15",
+      "position": [
+        -15.4049,
+        3.35,
+        -31.2381
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_16",
+      "position": [
+        -19.3505,
+        3.35,
+        -28.9601
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_17",
+      "position": [
+        -22.965,
+        3.35,
+        -26.1866
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_18",
+      "position": [
+        -26.1866,
+        3.35,
+        -22.965
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_19",
+      "position": [
+        -28.9601,
+        3.35,
+        -19.3505
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_20",
+      "position": [
+        -31.2381,
+        3.35,
+        -15.4049
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_21",
+      "position": [
+        -32.9816,
+        3.35,
+        -11.1957
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_22",
+      "position": [
+        -34.1608,
+        3.35,
+        -6.795
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_23",
+      "position": [
+        -34.7554,
+        3.35,
+        -2.278
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_24",
+      "position": [
+        -34.7554,
+        3.35,
+        2.278
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_25",
+      "position": [
+        -34.1608,
+        3.35,
+        6.795
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_26",
+      "position": [
+        -32.9816,
+        3.35,
+        11.1957
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_27",
+      "position": [
+        -31.2381,
+        3.35,
+        15.4049
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_28",
+      "position": [
+        -28.9601,
+        3.35,
+        19.3505
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_29",
+      "position": [
+        -26.1866,
+        3.35,
+        22.965
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_30",
+      "position": [
+        -22.965,
+        3.35,
+        26.1866
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_31",
+      "position": [
+        -19.3505,
+        3.35,
+        28.9601
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_32",
+      "position": [
+        -15.4049,
+        3.35,
+        31.2381
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_33",
+      "position": [
+        -11.1957,
+        3.35,
+        32.9816
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_34",
+      "position": [
+        -6.795,
+        3.35,
+        34.1608
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_35",
+      "position": [
+        -2.278,
+        3.35,
+        34.7554
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_36",
+      "position": [
+        2.278,
+        3.35,
+        34.7554
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_37",
+      "position": [
+        6.795,
+        3.35,
+        34.1608
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_38",
+      "position": [
+        11.1957,
+        3.35,
+        32.9816
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_39",
+      "position": [
+        15.4049,
+        3.35,
+        31.2381
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_40",
+      "position": [
+        19.3505,
+        3.35,
+        28.9601
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_41",
+      "position": [
+        22.965,
+        3.35,
+        26.1866
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_42",
+      "position": [
+        26.1866,
+        3.35,
+        22.965
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_43",
+      "position": [
+        28.9601,
+        3.35,
+        19.3505
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_44",
+      "position": [
+        31.2381,
+        3.35,
+        15.4049
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_45",
+      "position": [
+        32.9816,
+        3.35,
+        11.1957
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_46",
+      "position": [
+        34.1608,
+        3.35,
+        6.795
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    },
+    {
+      "id": "TorchLight_47",
+      "position": [
+        34.7554,
+        3.35,
+        2.278
+      ],
+      "color": [
+        1,
+        0.3,
+        0.055
+      ],
+      "intensity": 32,
+      "range": 8
+    }
+  ],
+  "camera": {
+    "position": [
+      0,
+      70,
+      60
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fov": 48,
+    "cutawayProperty": "camera_cutaway"
+  },
+  "navigation": {
+    "type": "flat_disk_with_obstacles",
+    "radius": 35.55,
+    "agentRadius": 0.38,
+    "note": "Generate engine navmesh from simplified collision; the JSON is a footprint description, not a baked navmesh."
+  },
+  "training": {
+    "enemySpawnIds": [
+      "enemy_00",
+      "enemy_01",
+      "enemy_02",
+      "enemy_03",
+      "enemy_04",
+      "enemy_05",
+      "enemy_06",
+      "enemy_07"
+    ],
+    "initialCount": 3,
+    "maxAlive": 8,
+    "respawnDelay": 2.0,
+    "resetMarker": "reset_station"
+  },
+  "rendering": {
+    "doubleSidedMaterials": [
+      "Banner_Plum",
+      "Bone",
+      "Inlay_Dark"
+    ],
+    "roofCategory": "Vault",
+    "recommendedAmbient": [
+      0.18,
+      0.14,
+      0.3
+    ],
+    "oculusLight": {
+      "position": [
+        0,
+        19,
+        0
+      ],
+      "color": [
+        0.5,
+        0.6,
+        1
+      ],
+      "intensity": 150
+    }
+  },
+  "provenance": {
+    "authoring": "Procedural mesh authoring in Blender 4.4; no paid generation or stock assets",
+    "reference": "User-supplied concept, source/concept-reference.png",
+    "referenceRights": "User-provided; ownership/licensing not independently verified"
+  }
+}

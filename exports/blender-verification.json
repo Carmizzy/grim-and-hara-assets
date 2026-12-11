@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "reopenedBlend": "the-cell.blend",
+  "arenaDiameterMeters": 72.0,
+  "floorAreaSquareMeters": 4071.5,
+  "roofMeshes": 10,
+  "roofPresentAndRenderable": true,
+  "cameras": [
+    "Camera_Interior",
+    "Camera_Layout"
+  ],
+  "sourceZUp": true,
+  "units": "meters"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "reopenedFile": "red-soul-hobgoblin.blend",
+  "variant": "red firecaster",
+  "bones": 28,
+  "redPalette": true,
+  "castWristLiftMeters": 0.8700000047683716,
+  "deformedVertices": 7766,
+  "maxNonCastingLegMotionMeters": 0.0,
+  "normalizedWeightsMaxError": 4.470348358154297e-08,
+  "socketAttachedTo": "hand_L",
+  "releaseFrame": 24,
+  "projectileTravelAtFrame42Meters": [
+    0.0,
+    -4.230000019073486,
+    0.0
+  ],
+  "hiddenAfterFrame55": true,
+  "frameRestored": 24,
+  "baseSnapshotSHA256": "da21901ccbbde0ad2d6fa7adcfa3de4b89b1e99e28b78c80180e2fd6bc5393b6"
+}

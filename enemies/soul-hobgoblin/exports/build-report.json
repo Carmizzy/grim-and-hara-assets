@@ -1,0 +1,27 @@
+{
+  "asset": "soul-hobgoblin",
+  "game": "Grim and Hara",
+  "blenderVersion": "4.4.0",
+  "triangles": 103992,
+  "meshObjects": 65,
+  "materials": 18,
+  "bones": 28,
+  "heightMeters": 2.753,
+  "widthMeters": 2.746,
+  "boundsBlender": {
+    "min": [
+      -1.37307608127594,
+      -0.8625901341438293,
+      0.017643798142671585
+    ],
+    "max": [
+      1.3732352256774902,
+      1.140238642692566,
+      2.770906448364258
+    ]
+  },
+  "restPose": "Crouched concept pose",
+  "animations": 0,
+  "rigType": "Starter deform rig, no IK/control rig",
+  "fingerCountPerHand": 4
+}

@@ -1,0 +1,1290 @@
+{
+  "asset": "Red Soul Cat",
+  "rigged": false,
+  "pose": "Low feline stalking stance matching the approved concept",
+  "reference": "Approved_Reference.png",
+  "full_resolution_reference": "Concept_FullResolution.png",
+  "coordinates": "Z up, front -Y, meters",
+  "floor_alignment_shift_m": 0.009197622537612915,
+  "pivots_m": {
+    "body": [
+      0,
+      0.03,
+      0.6608023774623871
+    ],
+    "fore_upper.L": [
+      0.22599999606609344,
+      -0.3310000002384186,
+      0.7278023660182953
+    ],
+    "fore_lower.L": [
+      0.2680000066757202,
+      -0.4300000071525574,
+      0.4228023886680603
+    ],
+    "fore_paw.L": [
+      0.28999999165534973,
+      -0.6019999980926514,
+      0.15180237591266632
+    ],
+    "hind_upper.L": [
+      0.2160000056028366,
+      0.4860000014305115,
+      0.6478023827075958
+    ],
+    "hind_lower.L": [
+      0.24199999868869781,
+      0.35100001096725464,
+      0.3918023705482483
+    ],
+    "hind_paw.L": [
+      0.2630000114440918,
+      0.5239999890327454,
+      0.10380237549543381
+    ],
+    "fore_upper.R": [
+      -0.22599999606609344,
+      -0.3310000002384186,
+      0.7278023660182953
+    ],
+    "fore_lower.R": [
+      -0.2680000066757202,
+      -0.4300000071525574,
+      0.4228023886680603
+    ],
+    "fore_paw.R": [
+      -0.28999999165534973,
+      -0.6019999980926514,
+      0.15180237591266632
+    ],
+    "hind_upper.R": [
+      -0.2160000056028366,
+      0.4860000014305115,
+      0.6478023827075958
+    ],
+    "hind_lower.R": [
+      -0.24199999868869781,
+      0.35100001096725464,
+      0.3918023705482483
+    ],
+    "hind_paw.R": [
+      -0.2630000114440918,
+      0.5239999890327454,
+      0.10380237549543381
+    ],
+    "tail": [
+      0,
+      0.685,
+      0.6498023774623871
+    ],
+    "head": [
+      0,
+      -0.49,
+      0.820802377462387
+    ],
+    "jaw": [
+      0,
+      -0.57,
+      0.820802377462387
+    ]
+  },
+  "jaw_hinge_world_m": [
+    0.0,
+    -0.5699999928474426,
+    0.8208023905754089
+  ],
+  "jaw_motion_test_passed": true,
+  "toes_per_paw": 4,
+  "cuff_projection_checks": [
+    {
+      "name": "Cuff_BoneBand1.L",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand2.L",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand1.R",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand2.R",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    }
+  ],
+  "lava_projection_checks": [
+    {
+      "name": "Shoulder.L",
+      "valid_rows": 66,
+      "rows": 66
+    },
+    {
+      "name": "ShoulderFork.L",
+      "valid_rows": 27,
+      "rows": 27
+    },
+    {
+      "name": "Foreleg.L",
+      "valid_rows": 46,
+      "rows": 46
+    },
+    {
+      "name": "Haunch.L",
+      "valid_rows": 67,
+      "rows": 67
+    },
+    {
+      "name": "HaunchFork.L",
+      "valid_rows": 28,
+      "rows": 28
+    },
+    {
+      "name": "Hock.L",
+      "valid_rows": 62,
+      "rows": 62
+    },
+    {
+      "name": "Flank.L",
+      "valid_rows": 107,
+      "rows": 107
+    },
+    {
+      "name": "FlankFork.L",
+      "valid_rows": 41,
+      "rows": 41
+    },
+    {
+      "name": "CurledTail.L",
+      "valid_rows": 288,
+      "rows": 288
+    },
+    {
+      "name": "TailFork1.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork2.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork3.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "Shoulder.R",
+      "valid_rows": 66,
+      "rows": 66
+    },
+    {
+      "name": "ShoulderFork.R",
+      "valid_rows": 27,
+      "rows": 27
+    },
+    {
+      "name": "Foreleg.R",
+      "valid_rows": 46,
+      "rows": 46
+    },
+    {
+      "name": "Haunch.R",
+      "valid_rows": 67,
+      "rows": 67
+    },
+    {
+      "name": "HaunchFork.R",
+      "valid_rows": 28,
+      "rows": 28
+    },
+    {
+      "name": "Hock.R",
+      "valid_rows": 62,
+      "rows": 62
+    },
+    {
+      "name": "Flank.R",
+      "valid_rows": 107,
+      "rows": 107
+    },
+    {
+      "name": "FlankFork.R",
+      "valid_rows": 41,
+      "rows": 41
+    },
+    {
+      "name": "CurledTail.R",
+      "valid_rows": 288,
+      "rows": 288
+    },
+    {
+      "name": "TailFork1.R",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork2.R",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork3.R",
+      "valid_rows": 7,
+      "rows": 7
+    }
+  ],
+  "components": [
+    {
+      "name": "Body_FelineTorsoAndNeck",
+      "region": "body"
+    },
+    {
+      "name": "Foreleg_Upper.L",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Foreleg_Lower.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Forepaw_PadAndFourToes.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw1.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw2.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw3.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw4.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Hindleg_Thigh.L",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Hindleg_HockAndShin.L",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Hindpaw_PadAndFourToes.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw1.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw2.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw3.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw4.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Foreleg_Upper.R",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Foreleg_Lower.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Forepaw_PadAndFourToes.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw1.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw2.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw3.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw4.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Hindleg_Thigh.R",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Hindleg_HockAndShin.R",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Hindpaw_PadAndFourToes.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw1.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw2.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw3.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw4.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Spine_Dorsal01",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal02",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal03",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal04",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal05",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal06",
+      "region": "body"
+    },
+    {
+      "name": "Tail_LongCurledBody",
+      "region": "tail"
+    },
+    {
+      "name": "Tail_RoundedTip",
+      "region": "tail"
+    },
+    {
+      "name": "Head_SkullAndUpperJaw",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownSpike.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.R",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownSpike.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CentralCrownSpike",
+      "region": "head"
+    },
+    {
+      "name": "Head_NasalCavity",
+      "region": "head"
+    },
+    {
+      "name": "Head_PurpleForeheadCrest",
+      "region": "head"
+    },
+    {
+      "name": "Ear_PointedOuter.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_CrimsonInterior.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperSaber.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_PointedOuter.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_CrimsonInterior.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperSaber.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_LowerJaw",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_DeepGullet",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_CurvedLining",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_Tongue",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Cuff_BoneBand1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_3.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_4.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_5.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_6.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_7.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_8.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_BoneBand2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_3.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_4.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_5.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_6.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_7.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_8.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_BoneBand1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_3.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_4.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_5.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_6.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_7.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_8.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_BoneBand2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_3.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_4.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_5.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_6.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_7.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_8.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Shoulder.L_ScarletEdge",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_Orange",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_GoldCore",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_ScarletEdge",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_Orange",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_GoldCore",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_ScarletEdge",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_Orange",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_GoldCore",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Haunch.L_ScarletEdge",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Haunch.L_Orange",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Haunch.L_GoldCore",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_ScarletEdge",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_Orange",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_GoldCore",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Hock.L_ScarletEdge",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Hock.L_Orange",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Hock.L_GoldCore",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Flank.L_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.L_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.L_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_CurledTail.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_Shoulder.R_ScarletEdge",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_Orange",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_GoldCore",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_ScarletEdge",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_Orange",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_GoldCore",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_ScarletEdge",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_Orange",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_GoldCore",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Haunch.R_ScarletEdge",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Haunch.R_Orange",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Haunch.R_GoldCore",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_ScarletEdge",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_Orange",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_GoldCore",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Hock.R_ScarletEdge",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Hock.R_Orange",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Hock.R_GoldCore",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Flank.R_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.R_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.R_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_CurledTail.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_GoldCore",
+      "region": "tail"
+    }
+  ],
+  "source_meshes": 193,
+  "export_meshes": 16,
+  "source_triangles": 371844,
+  "export_triangles": 371844,
+  "dimensions_m": [
+    0.8398089408874512,
+    2.407026171684265,
+    1.4448398351669312
+  ],
+  "bounds_m": [
+    [
+      -0.4199044704437256,
+      -0.9412626028060913,
+      0.0
+    ],
+    [
+      0.4199044704437256,
+      1.4657635688781738,
+      1.4448398351669312
+    ]
+  ],
+  "export_groups": {
+    "body": "SoulCat_body",
+    "fore_lower.L": "SoulCat_fore_lower_L",
+    "fore_lower.R": "SoulCat_fore_lower_R",
+    "fore_paw.L": "SoulCat_fore_paw_L",
+    "fore_paw.R": "SoulCat_fore_paw_R",
+    "fore_upper.L": "SoulCat_fore_upper_L",
+    "fore_upper.R": "SoulCat_fore_upper_R",
+    "head": "SoulCat_head",
+    "hind_lower.L": "SoulCat_hind_lower_L",
+    "hind_lower.R": "SoulCat_hind_lower_R",
+    "hind_paw.L": "SoulCat_hind_paw_L",
+    "hind_paw.R": "SoulCat_hind_paw_R",
+    "hind_upper.L": "SoulCat_hind_upper_L",
+    "hind_upper.R": "SoulCat_hind_upper_R",
+    "jaw": "SoulCat_jaw",
+    "tail": "SoulCat_tail"
+  },
+  "closed_solids_checked": 120,
+  "degenerate_cleanup": [],
+  "dental_refinement": "Premolars seated beneath maxilla",
+  "source_asset": "C:\\Users\\pwkmi\\Documents\\ChatGPT\\Grim and Hana\\outputs\\Soul_Cat\\Soul_Cat.blend",
+  "source_file": "Soul_Cat_Red.blend",
+  "export_file": "Soul_Cat_Red.glb",
+  "geometry_identity_verified_meshes": 193,
+  "local_geometry_and_UVs_identical": true,
+  "pose_matrix_tolerance": 1e-06,
+  "geometry_signatures": {
+    "Body_FelineTorsoAndNeck": "257dc5dba98671b4cbcbd6e8636f032a8edf8e3bda6d01fc62fe2d84887318ae",
+    "Cuff_BoneBand1.L": "c6162171882cfdf345daa49efe7765e3e81f991484833551912fa86ecc85dbd0",
+    "Cuff_BoneBand1.R": "219b47212be4c65a007e06e27fc1570e4337c4a7453b75b9b8393351db86b684",
+    "Cuff_BoneBand2.L": "ce59d3082bfb85f223221961a5ec1d9b4b151fba7389d4808069b2d19fbdd091",
+    "Cuff_BoneBand2.R": "fca79e3de236108fc210a342bd09a41ba8317c0a4a0f085772791717a23f0f82",
+    "Cuff_Stud1_1.L": "25c2f05b2db87ff777926993bb1528138a10322eee989c43016a618004429dcd",
+    "Cuff_Stud1_1.R": "8775ce7f0d306c5811a484900781120386fc9c21d95c489271c4a0e210fcfbb5",
+    "Cuff_Stud1_2.L": "f0581068fe5686ed40dc0f2244a715a76d3c7055b83c6324aa64695a0af2c853",
+    "Cuff_Stud1_2.R": "c1180a5646865109fab121047bdd4d5920bab60dae934b8411054561a7c7cb6c",
+    "Cuff_Stud1_3.L": "8775ce7f0d306c5811a484900781120386fc9c21d95c489271c4a0e210fcfbb5",
+    "Cuff_Stud1_3.R": "a9d481d7d86611d6fda48ee35d071bf51914db47a84d6b3b6dd5f017578e1b0b",
+    "Cuff_Stud1_4.L": "f0581068fe5686ed40dc0f2244a715a76d3c7055b83c6324aa64695a0af2c853",
+    "Cuff_Stud1_4.R": "42ff52ef2c91604041e698bbbbd67c22fa6001f733d8efbdcffd9dc0d34c89a6",
+    "Cuff_Stud1_5.L": "8775ce7f0d306c5811a484900781120386fc9c21d95c489271c4a0e210fcfbb5",
+    "Cuff_Stud1_5.R": "a9d481d7d86611d6fda48ee35d071bf51914db47a84d6b3b6dd5f017578e1b0b",
+    "Cuff_Stud1_6.L": "c1180a5646865109fab121047bdd4d5920bab60dae934b8411054561a7c7cb6c",
+    "Cuff_Stud1_6.R": "42ff52ef2c91604041e698bbbbd67c22fa6001f733d8efbdcffd9dc0d34c89a6",
+    "Cuff_Stud1_7.L": "6d55342b75ed1e319c9a4e8522aadd9f02b68518385469d7b39703c5b8316fd7",
+    "Cuff_Stud1_7.R": "70f873e70a72bd90b508178644fe01b8d3a6142aab8f7f8833858d5d983e5864",
+    "Cuff_Stud1_8.L": "e5e74e999327551092c4b57ab34cd6b7be5c1cf268f853d838eab23df6c66cea",
+    "Cuff_Stud1_8.R": "6afa9f221aa0b1ddd48feefb87dca4a08113a91186ed3944660243145a1db1e4",
+    "Cuff_Stud2_1.L": "31c4d43c7de3c2732029f9db65ffec630e9e1956f46e8850ca18bb13097491f6",
+    "Cuff_Stud2_1.R": "770af589a17043a4990da1c4c851a5a501e76c14b627f50ea893a80575285ddc",
+    "Cuff_Stud2_2.L": "c5c2c105747f153353f7ec7e6c0822041c1460a9d6ff262b5db325d1e33de8d1",
+    "Cuff_Stud2_2.R": "c5c2c105747f153353f7ec7e6c0822041c1460a9d6ff262b5db325d1e33de8d1",
+    "Cuff_Stud2_3.L": "1e5fe84e183e804cec31daaf69751d80891080f8b1e6748cc06cef68ac778a4d",
+    "Cuff_Stud2_3.R": "6d55342b75ed1e319c9a4e8522aadd9f02b68518385469d7b39703c5b8316fd7",
+    "Cuff_Stud2_4.L": "c01a778ae905ab418837adb06899b849b24140839afa5353d5b982d868ac0d49",
+    "Cuff_Stud2_4.R": "c01a778ae905ab418837adb06899b849b24140839afa5353d5b982d868ac0d49",
+    "Cuff_Stud2_5.L": "a9d481d7d86611d6fda48ee35d071bf51914db47a84d6b3b6dd5f017578e1b0b",
+    "Cuff_Stud2_5.R": "2cc67ff52097da54a04c46daf087706cca2860b6c9b00be74747d46a690e0223",
+    "Cuff_Stud2_6.L": "42ff52ef2c91604041e698bbbbd67c22fa6001f733d8efbdcffd9dc0d34c89a6",
+    "Cuff_Stud2_6.R": "42ff52ef2c91604041e698bbbbd67c22fa6001f733d8efbdcffd9dc0d34c89a6",
+    "Cuff_Stud2_7.L": "70f873e70a72bd90b508178644fe01b8d3a6142aab8f7f8833858d5d983e5864",
+    "Cuff_Stud2_7.R": "c5c2c105747f153353f7ec7e6c0822041c1460a9d6ff262b5db325d1e33de8d1",
+    "Cuff_Stud2_8.L": "6afa9f221aa0b1ddd48feefb87dca4a08113a91186ed3944660243145a1db1e4",
+    "Cuff_Stud2_8.R": "6d55342b75ed1e319c9a4e8522aadd9f02b68518385469d7b39703c5b8316fd7",
+    "Ear_CrimsonInterior.L": "c93d79c42a3456e0c945eb1538b7fdb62461fe15b6fb2e24669d63beb5848488",
+    "Ear_CrimsonInterior.R": "5653fce4de7089f05698520dd82b529cd71495896ddbb21ae8b331dc0ad32a35",
+    "Ear_PointedOuter.L": "5ff34d2039fe0f460f456603d0fde2573769b2c494a0d7f31e9b84451c726522",
+    "Ear_PointedOuter.R": "647105c04a139739d378db3e000c549ca2644c83b187bdda5dde2d4710af1209",
+    "Ear_RaisedRim.L": "46f33e64b2cc7e1af667530c2d9418670e8b948283c0b0642835e6c392bb64b9",
+    "Ear_RaisedRim.R": "3ad2f2e40ae3db6d18b2e12a45961a91670634b368de6ebcd47a59217f0d4d06",
+    "Eye_DeepSocket.L": "7723f21f326be168d3e5de44043e71a7a316341e06ca8473753c6b3f4eedc796",
+    "Eye_DeepSocket.R": "db19664175b3c05465885789753ff6d4f6e3c95988a5734ba6903709a3a7af99",
+    "Eye_MoltenSoul.L": "866f447edd06f79d4e9ef9c9e2e1a99f08ba588d5bf2bd867d21407208da480a",
+    "Eye_MoltenSoul.R": "e058ce93d9cf131ee75567e7088e41ae06d309dc09b8cff7d78c251d93e883b2",
+    "Foreleg_Lower.L": "f0bec65f23f461eb7a814cb618149db68b76b83d91aef7e9ed9e8e40339a3398",
+    "Foreleg_Lower.R": "5e73f7494e87fde8b2351cdb053895c0631fef681347be1cd5cea88176247b33",
+    "Foreleg_Upper.L": "684fc4248b0e547d9a2f51a016e4c317aafb7e9c253cd4772f52dbe1b8d0f8ce",
+    "Foreleg_Upper.R": "8aba8b22c894804da601902410da0c0edfff7e034a09dbc1aa117bed76a37d96",
+    "Forepaw_Claw1.L": "5ac0b4cb5eba7d4e240b006e14132beb1ca2a3ac23e0d3f80de8f19ee8ceb347",
+    "Forepaw_Claw1.R": "ca3992eeeeb44574c7a615493cd1c4fb1d27b236f6e84e2537f498c7bcc2ed47",
+    "Forepaw_Claw2.L": "3aea45e80e8b4378dfc95a389fb594e78ff468402fc3b2dfff6b44114ab27944",
+    "Forepaw_Claw2.R": "795502caec8d214b4d2b1fa9087090ec894950f1ebdb48bc484b11634208f39e",
+    "Forepaw_Claw3.L": "17005b0b842788a60d09aee08d2499ef320a8b93907f436bfe6e090c93f31aa7",
+    "Forepaw_Claw3.R": "c8c677917b2d6cbe142267a6c528250aba11947a1bc172b3039ae02a3da91e7d",
+    "Forepaw_Claw4.L": "234f182ce7cc347b49ef5915253739174d12bfda4db010cab15ef04ec653d419",
+    "Forepaw_Claw4.R": "3796eb0ada60fc59af83460c7df0e7454038663a55a29ffa6bc3bdbfcae47df4",
+    "Forepaw_PadAndFourToes.L": "b434011ba312f164038810bf04d70f0d185230f84950d5d295fa080d5d2af53c",
+    "Forepaw_PadAndFourToes.R": "b434011ba312f164038810bf04d70f0d185230f84950d5d295fa080d5d2af53c",
+    "Head_AngryBrow.L": "3a4fcb0188921284cb56f2cee8048aaf905a6128e9608c392f127bfe79a8da0a",
+    "Head_AngryBrow.R": "0d97e9ee32398193c03e6073e6cc9ff1f61015f2cffbfac14fd88f520909feb1",
+    "Head_CentralCrownSpike": "156696db1bfb6856c195383a710b26640162d1414b99926c6a158539817359d7",
+    "Head_CheekFlare.L": "594d0d1b22ae50650c9803bb1307f44e5ab442ee2e85292269e2b08b48e2ac5f",
+    "Head_CheekFlare.R": "494ae2b9b8b2e30320a9b7c3c48cff8d1a73e39f52b092fa62a25c6aa78f424d",
+    "Head_LowerJaw": "149dd0aa460134d9c2f045e00bd725645be5462bcfcd79f5eaa2932868c8634e",
+    "Head_NasalCavity": "7bbfd6457f727dd3523f8c1b211e625e63387125342eb818a4ae63a722536e96",
+    "Head_PurpleForeheadCrest": "0813ce0217c52a23b818c93c97a94643e10acfb6afaac1aa7101d7f458292efe",
+    "Head_SkullAndUpperJaw": "967e89211c38b6eba8f979ed6e7b116671243fd2269b6ae638cf8e4b9923e362",
+    "Head_SweptCrownSpike.L": "cab07d532efd3fee1bec98d53116774213795927f8482f9626a9007c4b94aab6",
+    "Head_SweptCrownSpike.R": "4e34bb57ee00037eed755a6fd39d78bea586e9c541b41fa8de9f044636d18269",
+    "Hindleg_HockAndShin.L": "b340f0785cb33c8ed467ffaf244220cf9fb10017f96161e72cebce980be66865",
+    "Hindleg_HockAndShin.R": "4515128fc054b9bbf5dc4fe6b0fb865dede01c8cb6561757b5a1cc52968ce80c",
+    "Hindleg_Thigh.L": "cb9df49c4dc7a502b4f1d6b1d81aba9566471215e78dbad9c0f1bb06a14b5a9c",
+    "Hindleg_Thigh.R": "a31739aebc0a6788148e268853ee73030069ac8a23e09075092a26337a03d653",
+    "Hindpaw_Claw1.L": "e744faa88b1367a7240cdd533db7be258a75f8768097438521371fb183da861e",
+    "Hindpaw_Claw1.R": "588d054e5d4d325b4efb94c89e0c980ea836a7cd9a3c468abf991cc5f9cf27a0",
+    "Hindpaw_Claw2.L": "092aabced546a6bb8eb778dc21026171322fda471b2a6e34c838638e85cbbd4e",
+    "Hindpaw_Claw2.R": "5750e88e24c6f41ebb8cf5999ef592d30d505a4bd094c3721665479e31cdaa88",
+    "Hindpaw_Claw3.L": "f75b7d418bc38f5603a746ee29996699224eacf01d24b2ed7ef46bc3bda2b2a3",
+    "Hindpaw_Claw3.R": "e02b980996999bcd3294b5a77c3acd0ba4e1eb329d6a8916a2fe99c81e4cdce9",
+    "Hindpaw_Claw4.L": "b3f81540d3d9dfbe1ae88418c3ca2f789fc78a9f1d5d7ee2490326f730a4c4de",
+    "Hindpaw_Claw4.R": "8cbc3d7e41f6b83a7fc03dfd54046df5b46c76f5cb505891415e2d03eef0163c",
+    "Hindpaw_PadAndFourToes.L": "ec212fcf71a016b6abd5867339ecbeb5239dc4c473e0e4cfeb4ac712b51a7a4e",
+    "Hindpaw_PadAndFourToes.R": "ec212fcf71a016b6abd5867339ecbeb5239dc4c473e0e4cfeb4ac712b51a7a4e",
+    "Lava_CurledTail.L_GoldCore": "c3303603e9d2ba6ce3b24b3c49745c20283172e2d3897956336f44e01663080a",
+    "Lava_CurledTail.L_Orange": "b0b28f571e0ee44c6f2c1da142c846354be16a95915d95901b2825e288abc143",
+    "Lava_CurledTail.L_ScarletEdge": "e1a3ab6be398d7646d2fbd3fb6fa8b3fc850942936cc5cae018ecda4d54f1457",
+    "Lava_CurledTail.R_GoldCore": "4ea542a857dab6545418001aae606f33dbc696cc9c235e04916ef1104c35dcfb",
+    "Lava_CurledTail.R_Orange": "66619744774fed34ae61c9192f04edbadf382df4b6d4ed68decbba0e688b120c",
+    "Lava_CurledTail.R_ScarletEdge": "0f32b3725502aec2610e84bfcd75e482d4290bcc1d05e342ce85c5276919e355",
+    "Lava_Flank.L_GoldCore": "a1f3c8e005b90880ecdecf52be4c7ef43d702dad2d934eda6018d54e1dbf1c39",
+    "Lava_Flank.L_Orange": "2a9dcf373bf24b4ed2467143d3b40f26b4271b636fd13aab4897de345850c0d5",
+    "Lava_Flank.L_ScarletEdge": "643d9006d9e9d9ebf55d7556048ac6192892f326edf4de2054d3dede43688a86",
+    "Lava_Flank.R_GoldCore": "9ee5514093d6b2d6abeba35c8fbfd24eb9156ea95037c48a6c2d1c8214e0a7b8",
+    "Lava_Flank.R_Orange": "06fe9ae44c6a77d5b156cd8a688caaa5b95193cd3eb62dbabd685c271496db38",
+    "Lava_Flank.R_ScarletEdge": "985e79985fdf7ad05a7a51fa97b967763f23b2d0f8a0dcd880bf80e3cb4ae3dd",
+    "Lava_FlankFork.L_GoldCore": "ede782e729dfffc669085224793c9973a38672dde798d11a45a174ef4307e820",
+    "Lava_FlankFork.L_Orange": "ebd60f3b70980760379fdf200436a13143639de55cce963bf7a37c9f4405f74f",
+    "Lava_FlankFork.L_ScarletEdge": "7e6f5199e5193a6529c3e46facc7afdce1f669b1834d8dc224382b0403653e09",
+    "Lava_FlankFork.R_GoldCore": "47451ac61de37773b9c692d4e98cf79a1a3b5a06acfe684a96dbabc387708303",
+    "Lava_FlankFork.R_Orange": "71be626416a5f6da61ee17f01c5629d0892352a202fb95f809cb8d4dab70575d",
+    "Lava_FlankFork.R_ScarletEdge": "3563a615b849b8959719239e3c8cdbb42b714a4c8ba4af6ec501e1de3939eec5",
+    "Lava_Foreleg.L_GoldCore": "2c992a6b05cb825e071dfe4e55f7d14a6a8ea84bd14cc0709722bc0fc8778267",
+    "Lava_Foreleg.L_Orange": "d5f89ca7e5512a78277bd9a41014d438257b43c678f77320b899b6b74461efa4",
+    "Lava_Foreleg.L_ScarletEdge": "a35b089662b14430ecf2a36ec078107ede478b9451da22a5fbd276cda9ca3215",
+    "Lava_Foreleg.R_GoldCore": "11f73106a44fa72866c11ecf26d8db73d98381ce00c6a78a32f06ee2709a2610",
+    "Lava_Foreleg.R_Orange": "2e2a1df7c26262d92a951f520939b52a428a35460e43ac7c4e05a58f430ae0ae",
+    "Lava_Foreleg.R_ScarletEdge": "c29ac7a2e9e91fbc062364ae62962e6bd5eae9dd90e5a76d583cf3bbd0edc3dd",
+    "Lava_Haunch.L_GoldCore": "0a19c873ceb46b80d23e5d3e1b7d9086c155f997a21a9f8bf0a13a4b5daf120a",
+    "Lava_Haunch.L_Orange": "d6d05da26e209d65bb20faf67be699e10b291d5f39ae9d3aee5b14dc2f38ea77",
+    "Lava_Haunch.L_ScarletEdge": "2cf0c1b85b1152ad3b378ac534d6bb4e54f4161859b9cbc3c2ab832f6b22fcf5",
+    "Lava_Haunch.R_GoldCore": "9c3022272f7fec6b904282b43608eb1fbb4e84b7303b47b648cf0337091f2372",
+    "Lava_Haunch.R_Orange": "321a60e7734cac420af04f59b3ff582b71f65c416860d87bee178af48b508dd6",
+    "Lava_Haunch.R_ScarletEdge": "1066dd795816d8dfa531b7631dd2e64d20cc8d648cf9c7c55e7548f4f1430882",
+    "Lava_HaunchFork.L_GoldCore": "5fdc012eff7e001e6cc950556facdab779d2b38e5bc70c1f405984ac0ab5a52f",
+    "Lava_HaunchFork.L_Orange": "336a4b8441383ba8f2bbe0c756ede346f95bd4db85101b2f94dfdb585e66b7b1",
+    "Lava_HaunchFork.L_ScarletEdge": "b9cd410b10ba65cf7332b7bf41ebaba2f90e109156da9eca1720ca5b53a1e4b3",
+    "Lava_HaunchFork.R_GoldCore": "502dc0382059bdd92c71499050a562a4861191fc3b057ac7493446c743d58d4b",
+    "Lava_HaunchFork.R_Orange": "a7ce7a0d834d86b876166fe45948f12898fa49170a927189897683ef368d7869",
+    "Lava_HaunchFork.R_ScarletEdge": "5cb76483b7fefeef4ac0ca095ae542be44628ca3f773e36cbc782c33853ac5f1",
+    "Lava_Hock.L_GoldCore": "f590158810efd506b055cc78dca67403dfa65f3b6e0b52972fb63ca3f4175258",
+    "Lava_Hock.L_Orange": "db3ae0bf3c998365c31ad72320388a9805058d1784211e257748f20ae2b14d05",
+    "Lava_Hock.L_ScarletEdge": "c448670d17146829a9e879083a207dfdafd60bbf6cf9742e539517b5a247a516",
+    "Lava_Hock.R_GoldCore": "ed7351cbd7a1b7783bb85cff2535fbf9a151c2b2481d2c2e4d6301e67aa1bc7d",
+    "Lava_Hock.R_Orange": "57127a58eefae429bcfdaa57c6c8530e599aa030a5ca8110a8cc1f0bd5922ac0",
+    "Lava_Hock.R_ScarletEdge": "70aad7469275d9c4dc1656c96f625630cfb0e43c541d0cbc94e4fa81a677ac10",
+    "Lava_Shoulder.L_GoldCore": "3c650c7f66ef81234507078b712d4a90800c97bb9495dd5520a2ac137a5ceccd",
+    "Lava_Shoulder.L_Orange": "cde24d69bf3eef99aed4217743874d362bc5fc215ef26ee0847bfebd209c12cd",
+    "Lava_Shoulder.L_ScarletEdge": "fabb280782b3eae642adfe2037c4e671dd5a2e1c7028d13b51d7752faa0d5e67",
+    "Lava_Shoulder.R_GoldCore": "e9a8133169d4da0c011dddf93e3f764f98faa973f1e26daeac41a655888e7fee",
+    "Lava_Shoulder.R_Orange": "8dbc7a59b4518ed283c617633cf982dbbf877a20be13abaefacc42f282c35b1b",
+    "Lava_Shoulder.R_ScarletEdge": "6ab67574093f2b22c3e18d4045ed364083a6cf32f071625fde84068be26ee630",
+    "Lava_ShoulderFork.L_GoldCore": "b9192181df6b5ded2556a71f89aae58cdb977f154963aa0130afd97e6e04b683",
+    "Lava_ShoulderFork.L_Orange": "773402c86f60fabd08cc27c9dca94a971708e5899d19b98871e0a764dc9af98d",
+    "Lava_ShoulderFork.L_ScarletEdge": "89ec210e305db3ffb0c6074551f6f45260fba7bcb0e4842ee73f77602180b475",
+    "Lava_ShoulderFork.R_GoldCore": "bf321d9e8473a0164c57efa5f37f1db1a9b063ffed221bc63a32d32a059ff650",
+    "Lava_ShoulderFork.R_Orange": "8e3b2130741a8258643e8e2bf94c8a9fd032580b14f6bdb06ab40cf6967f7843",
+    "Lava_ShoulderFork.R_ScarletEdge": "cf4a0c60cd14525128077e8510f1f7e444da4113f37b8c43bafdbd2acc32ecbe",
+    "Lava_TailFork1.L_GoldCore": "3b544e37c1cd5926825cb9915e3de33bd6bd7f6766754ff829db56495823f0c4",
+    "Lava_TailFork1.L_Orange": "2233c9bce96c9367089dec2b97f6c8cb5820786a044c15f7cef4a831e09653b7",
+    "Lava_TailFork1.L_ScarletEdge": "a8d40082b8bc26a21684aa53b972eb0c09d6fb9cb0d0b9dc36efd4bdd47991da",
+    "Lava_TailFork1.R_GoldCore": "68a05f097b065353fe3bff37a92b68846cc3d3daf124a9394df7403419775038",
+    "Lava_TailFork1.R_Orange": "5b0814cff924500921405704a22ce4ceabb0bfb61454edb248e7487131d9a312",
+    "Lava_TailFork1.R_ScarletEdge": "fd4c94f4e016a79f6e4a4967b29f61d98e6a73a4e6cd69edd3563eecc9c28185",
+    "Lava_TailFork2.L_GoldCore": "f4e21cb4e83f298e784824e8a7bf93e8e77d20fe3e504734c0c99b12695ee810",
+    "Lava_TailFork2.L_Orange": "91c0d7729fd7a32b547f29b1b3929d1e5403d795f4328141a4231f7d934e7512",
+    "Lava_TailFork2.L_ScarletEdge": "2092c4c00ed31662aea09b2b57799e7ed0b246a8b6578299eff3f47ac879c633",
+    "Lava_TailFork2.R_GoldCore": "37d96d58a1b3f13df9d27a447959533fbca901239d89a69bb45628899194dd66",
+    "Lava_TailFork2.R_Orange": "162d6b9b23ffb36c2ca1397d79b0425414503d7c43835515a8595c7cec54fbf3",
+    "Lava_TailFork2.R_ScarletEdge": "9fe99f1dbbccd07d75b074ef8e78371425aa0934b0ac0a09298d9cc4000a51ce",
+    "Lava_TailFork3.L_GoldCore": "9165831babf9059de98666a2c72c2a6a71e97030ce9308aed65cc0ec69003e01",
+    "Lava_TailFork3.L_Orange": "c4060b6809b5c0204fbf5c8a6bbb86a97be3627b95c5ee8176415a8ed7f3ebf1",
+    "Lava_TailFork3.L_ScarletEdge": "eeaed4cae74ce2f6aef1178202660aa0bbd1e59998fc5a8143d3c8006ff336a1",
+    "Lava_TailFork3.R_GoldCore": "acb8a609ff1e095efd8036f664acc82bec4810cce5e6854176bd796cd100b365",
+    "Lava_TailFork3.R_Orange": "b0ed40280483feb82cde001838020ba49acfdf5131c0018910adf035e2c97fd8",
+    "Lava_TailFork3.R_ScarletEdge": "60efcd0f4298db1a5e5b12b277be82a202469f118d36d02b7d5402b40f9d5f5d",
+    "Mouth_CurvedLining": "1774db3fa0569b1789ba89497667ade5af50709776f25c1e5d0bd15dced11663",
+    "Mouth_DeepGullet": "4afcdd92554ad13629535405e5de163445afe6ebd3da4f478d74a77f83848b4a",
+    "Mouth_Tongue": "dba64f1a5eb60dd4345336a90f364bfdc3caba1c57391521b7679bbc74d95c57",
+    "Spine_Dorsal01": "79b660e0d59e9022172fa9174b23dbc1c4db6749c8054eb211f465ab2e812230",
+    "Spine_Dorsal02": "33a2aafab6e2f6dcaee18efe4a864ec125d74f3d31e4c9e939a1100218063660",
+    "Spine_Dorsal03": "b00940502f3a31f63271b5306f3a4fb23c0b68188672eeb9d30d97629590c59c",
+    "Spine_Dorsal04": "d4ae4924c206687e77b4fd5eb78eaf69d05ea8f012b2d349c25d3b3766b7d28d",
+    "Spine_Dorsal05": "5c19dedee3fce78780de63fc4b18ed6eb8ca006fb29db0da0fd1dc100ba65e9d",
+    "Spine_Dorsal06": "d02cc16623a911c9cfb1a8a1d64f8442ac925b21431181cce08ab5d460cab515",
+    "Tail_LongCurledBody": "cecdc7f27c75d904989d4eb70b6bbaed611c3429a83e7f139f093a1143c95c64",
+    "Tail_RoundedTip": "ebc9ced1f08d280414c307e4e92313f043a238c40eee232ba3a5a0212cb15984",
+    "Tooth_LowerCornerFang.L": "fddf1d9f7c122939a7f51ed405fc256f63c6742690d5110151a6d68fde2b0d3e",
+    "Tooth_LowerCornerFang.R": "6e67962f02e1100b1a823a58dd8cd0ac9f381360685ceacd7fb2abeca42ec18c",
+    "Tooth_LowerIncisor1.L": "e76307343e93711dda0bba86c4de5e8fb4212b692af6a1dfb6800a0cdbf7d2ef",
+    "Tooth_LowerIncisor1.R": "2426762a16cffb184a2e49dcf90711b7746ab6a9c233471400aa23e6472cfd07",
+    "Tooth_LowerIncisor2.L": "cbe2a17a5642970a1cfe16566c563b3894736031efd2142a304fc651c83f2638",
+    "Tooth_LowerIncisor2.R": "beaef6815edcf0759c739af5f5e60f392f686aca598893b8199a920f94388117",
+    "Tooth_LowerIncisor3.L": "c65a33927cb8fea78f2f2888ece2508a95c76d63ff976fe02752a2aa8ceb1dc3",
+    "Tooth_LowerIncisor3.R": "efe08b936b53e0359ba57567553d990d79bee9ab24a2a5464b73716d56c569ad",
+    "Tooth_LowerPremolar1.L": "6217e2ad217208e04feb78233e3328675d48bd0885e4333500bd72105e62588c",
+    "Tooth_LowerPremolar1.R": "ab7492b912a9e759aa831b1a2ea241e23c575faec0741849a08b8cad6cbdca7c",
+    "Tooth_LowerPremolar2.L": "7050a9341034d4aff6b740e3208de8318ce3feebca2b55ce6bb8837f391129f9",
+    "Tooth_LowerPremolar2.R": "9541802babfdd26c426e02b12d163041c7642b5c82e21123784eab106b09a0ee",
+    "Tooth_UpperIncisor1.L": "efdd8134869375e121a468f98655129155e60888d117a078a383c5a95765aa60",
+    "Tooth_UpperIncisor1.R": "61579a62d4393fcbd40a15f98440b1b10dc14ab8eccb0c80002911988684d3b5",
+    "Tooth_UpperIncisor2.L": "73ed94903714abe6b483dfdf24ac29f4366276820700e51afaa4d8f30e9756c4",
+    "Tooth_UpperIncisor2.R": "19b86d086b318f437c08a3a4606233e7a04d45d7babb7008f9adc69341c45644",
+    "Tooth_UpperIncisor3.L": "8c85412e8a743a639bd0e1707560376c1793fd3e8d2a0715d559ef20b669c32f",
+    "Tooth_UpperIncisor3.R": "76b9ab3ae92e2e27a9deb16c51e7c579fc19281ad5da123b041d3893e6ba14f6",
+    "Tooth_UpperPremolar1.L": "bb1a5c2ffec1a09084c86530ad306cfef05857f06ccb55ab462f430d0f876bbb",
+    "Tooth_UpperPremolar1.R": "c2f1683844f4fe6f467bdd2fa0890ec4dd572bfe9d35c7ec3be480362457ef75",
+    "Tooth_UpperPremolar2.L": "10e93d6efe74e28240facda088c2109329824a781a10a84fe96973f096e2753b",
+    "Tooth_UpperPremolar2.R": "ec7e203657b20e6a166a6f785ca29f4f26d81343e45ce7dae4e90100857461d1",
+    "Tooth_UpperSaber.L": "0196ab46f0b519319d783b6a4535ed8dca8129b4153b7def8ebbbe0a4f6e1e5a",
+    "Tooth_UpperSaber.R": "553874d0175ef794c9bfa15b969de5ec31461fa172e127ed43e2b6a66049cccc"
+  },
+  "attack": {
+    "type": "Fire breath",
+    "origin": "Mouth",
+    "socket": "Socket_FireBreath_Mouth",
+    "source_region": "head",
+    "spawn_world_m": [
+      0.0,
+      -0.9850000143051147,
+      0.6788023710250854
+    ],
+    "aim_world": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "socket_local_forward": "+Z",
+    "effect_forward": "-Y",
+    "effect_asset": "Soul_Cat_Red_FireBreath.glb",
+    "engine_logic_included": false
+  },
+  "changed_materials": [
+    "Soul Cat | obsidian plum",
+    "Soul Cat | plum muscle",
+    "Soul Cat | purple crown",
+    "Soul Cat | crimson ear interiors",
+    "Soul Cat | mouth lining",
+    "Soul Cat | tongue",
+    "Soul Cat | scarlet fissure edge",
+    "Soul Cat | orange fissure",
+    "Soul Cat | molten core"
+  ]
+}

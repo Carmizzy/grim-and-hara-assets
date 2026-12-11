@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Cell · Grim & Hara</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/package/build/three.module.js"}}</script>
+</head><body>
+<canvas id="world" aria-label="Playable 3D dungeon. WASD move, mouse aim, left click attack, Space dash."></canvas>
+<div class="vignette"></div>
+<header><div class="brand"><span class="sigil">☠</span><div>GRIM <i>&</i> HARA<small>THE TRAINING GROUNDS</small></div></div><div class="location"><span class="eyebrow">SANCTUARY  /  01</span><h1>The Cell</h1><span class="sub">Sharpen your edge. Return stronger.</span></div><div class="tools"><button id="view" title="V: change camera">TACTICAL VIEW <kbd>V</kbd></button><button id="pause" title="Escape: pause">PAUSE <kbd>ESC</kbd></button></div></header>
+<aside class="mission"><span class="eyebrow">A PLACE TO BEGIN AGAIN</span><h2>No stakes.<br>Only practice.</h2><p>A sealed circle beneath the world.<br>Learn your reach. Find your rhythm.</p><button class="primary" id="training">Begin training <span>↗</span></button><button class="quiet" id="reset">Reset arena <kbd>R</kbd></button><div class="status"><span class="dot"></span><span id="status">Free exploration</span></div></aside>
+<aside class="telemetry"><span class="eyebrow">THIS SESSION</span><dl><div><dt>WAVE</dt><dd id="wave">—</dd></div><div><dt>DEFEATED</dt><dd id="kills">00</dd></div><div><dt>ACTIVE</dt><dd id="alive">00</dd></div></dl><p id="waveHint">The gates are quiet.</p><canvas id="minimap" width="180" height="180" aria-label="Arena minimap"></canvas><span class="north">N</span></aside>
+<div id="notice" role="status"></div><div id="combo"></div>
+<footer><div class="vitals"><div class="eyebrow">GRIM <span>UNDYING · TRAINING</span></div><div class="health"><div id="healthFill"></div></div><div class="vital-label"><span id="hp">100 / 100</span><span id="dash">DASH READY</span></div></div><div class="controls"><span><kbd>W A S D</kbd> Move</span><span><kbd>MOUSE</kbd> Aim</span><span><kbd>LMB</kbd> Strike</span><span><kbd>SPACE</kbd> Dash</span><span><kbd>Q</kbd> Weapon</span></div><button id="weapon" class="weapon"><span class="weapon-icon">⚔</span><span><small>PRACTICE WEAPON</small><strong id="weaponName">Reaper’s Scythe</strong></span><kbd>Q</kbd></button></footer>
+<div id="loading"><div class="eyebrow">GRIM & HARA</div><h2>The Cell</h2><div class="loader"></div><p id="loadMessage">Opening the iron gates…</p></div>
+<div id="paused" hidden><div class="eyebrow">TAKE A BREATH</div><h2>Time stands still.</h2><p>Press Escape or Resume to return.</p><button id="resume" class="primary">Resume training ↗</button></div>
+<script type="module" src="main.mjs"></script></body></html>

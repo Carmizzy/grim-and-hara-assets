@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "main": {
+    "bytes": 21550388,
+    "triangles": 460685
+  },
+  "context": {
+    "bytes": 246376,
+    "triangles": 4361
+  },
+  "zones": 5,
+  "markers": 6,
+  "checks": [
+    "GLB 2.0 header/chunks",
+    "self-contained buffers",
+    "finite vertex attributes",
+    "accessor bounds",
+    "valid triangle indices",
+    "Blender/export triangle agreement",
+    "zone-marker axis agreement",
+    "separate optional backdrop",
+    "roof metadata",
+    "Blender source signature"
+  ]
+}

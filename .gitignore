@@ -1,0 +1,26 @@
+*.blend1
+*.blend2
+node_modules/
+preview-server.log
+preview-server-error.log
+
+# Publishing hygiene
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.log
+*.tmp
+*.blend1
+*.blend2
+node_modules/
+.pnpm-store/
+__pycache__/
+.tools/
+.godot/
+.vs/
+.DS_Store
+Thumbs.db

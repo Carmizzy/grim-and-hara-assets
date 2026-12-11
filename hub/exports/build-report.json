@@ -1,0 +1,16 @@
+{
+  "name": "Death's Bungalow",
+  "game": "Grim and Hara",
+  "blenderVersion": "4.4.0",
+  "islandWidthMeters": 54,
+  "islandDepthMeters": 44,
+  "mainModelTriangles": 460685,
+  "contextTriangles": 4361,
+  "mainMeshObjects": 260,
+  "contextMeshObjects": 13,
+  "materials": 54,
+  "zones": 5,
+  "markerCount": 6,
+  "palms": 13,
+  "modelOnly": true
+}

@@ -1,0 +1,25 @@
+{
+  "asset": "Soul Goblin",
+  "source_meshes": 132,
+  "export_meshes": 16,
+  "source_triangles": 235526,
+  "export_triangles": 235524,
+  "dimensions_m": [
+    1.282248854637146,
+    0.6092604994773865,
+    1.4608311653137207
+  ],
+  "armatures": 0,
+  "UV_meshes": 16,
+  "degenerate_triangles": 0,
+  "closed_solids_checked": 116,
+  "closed_solids_non_manifold_edges": 0,
+  "source_jaw_tongue_displacement_15_degrees_m": 0.04791645225126617,
+  "source_and_export_jaw_motion_passed": true,
+  "head_unchanged_by_jaw_rotation": true,
+  "eye_vertex_colors_exported": true,
+  "feet_on_ground": true,
+  "external_textures": 0,
+  "clean_GLB_import_passed": true,
+  "GLB_sha256": "9a764c79d52b9d2e05e25790facd409336583dfeba781df1e315d2a262875422"
+}

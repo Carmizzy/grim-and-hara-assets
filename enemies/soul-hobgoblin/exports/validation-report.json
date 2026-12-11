@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "rigged": {
+    "bytes": 3043132,
+    "triangles": 103992,
+    "vertices": 54823,
+    "skinVertices": 54823,
+    "skins": 1
+  },
+  "static": {
+    "bytes": 1918880,
+    "triangles": 103992,
+    "vertices": 54823,
+    "skinVertices": 0,
+    "skins": 0
+  },
+  "heightMeters": 2.753,
+  "checks": [
+    "GLB 2.0 headers/chunks",
+    "self-contained buffers",
+    "finite positions",
+    "accessor bounds",
+    "valid triangle indices",
+    "normalized skin weights",
+    "valid joint indices",
+    "finite inverse bind matrices",
+    "matching static/rigged geometry",
+    "studio excluded",
+    "no animation clips",
+    "Blender source signature"
+  ]
+}

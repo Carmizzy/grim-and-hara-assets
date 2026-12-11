@@ -1,0 +1,13 @@
+{
+  "arenaDiameterMeters": 72.0,
+  "floorAreaSquareMeters": 4071.5,
+  "wallHeightMeters": 8.68,
+  "ceilingHeightMeters": 16.9,
+  "meshObjects": 262,
+  "triangles": 433956,
+  "materials": 31,
+  "markers": 12,
+  "collisionObstacles": 28,
+  "blenderVersion": "4.4.0",
+  "exportYUp": true
+}

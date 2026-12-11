@@ -1,0 +1,1058 @@
+{
+  "asset": "Soul Cat",
+  "rigged": false,
+  "pose": "Low feline stalking stance matching the approved concept",
+  "reference": "Approved_Reference.png",
+  "full_resolution_reference": "Concept_FullResolution.png",
+  "coordinates": "Z up, front -Y, meters",
+  "floor_alignment_shift_m": 0.009197622537612915,
+  "pivots_m": {
+    "body": [
+      0,
+      0.03,
+      0.6608023774623871
+    ],
+    "fore_upper.L": [
+      0.22599999606609344,
+      -0.3310000002384186,
+      0.7278023660182953
+    ],
+    "fore_lower.L": [
+      0.2680000066757202,
+      -0.4300000071525574,
+      0.4228023886680603
+    ],
+    "fore_paw.L": [
+      0.28999999165534973,
+      -0.6019999980926514,
+      0.15180237591266632
+    ],
+    "hind_upper.L": [
+      0.2160000056028366,
+      0.4860000014305115,
+      0.6478023827075958
+    ],
+    "hind_lower.L": [
+      0.24199999868869781,
+      0.35100001096725464,
+      0.3918023705482483
+    ],
+    "hind_paw.L": [
+      0.2630000114440918,
+      0.5239999890327454,
+      0.10380237549543381
+    ],
+    "fore_upper.R": [
+      -0.22599999606609344,
+      -0.3310000002384186,
+      0.7278023660182953
+    ],
+    "fore_lower.R": [
+      -0.2680000066757202,
+      -0.4300000071525574,
+      0.4228023886680603
+    ],
+    "fore_paw.R": [
+      -0.28999999165534973,
+      -0.6019999980926514,
+      0.15180237591266632
+    ],
+    "hind_upper.R": [
+      -0.2160000056028366,
+      0.4860000014305115,
+      0.6478023827075958
+    ],
+    "hind_lower.R": [
+      -0.24199999868869781,
+      0.35100001096725464,
+      0.3918023705482483
+    ],
+    "hind_paw.R": [
+      -0.2630000114440918,
+      0.5239999890327454,
+      0.10380237549543381
+    ],
+    "tail": [
+      0,
+      0.685,
+      0.6498023774623871
+    ],
+    "head": [
+      0,
+      -0.49,
+      0.820802377462387
+    ],
+    "jaw": [
+      0,
+      -0.57,
+      0.820802377462387
+    ]
+  },
+  "jaw_hinge_world_m": [
+    0.0,
+    -0.5699999928474426,
+    0.8208023905754089
+  ],
+  "jaw_motion_test_passed": true,
+  "toes_per_paw": 4,
+  "cuff_projection_checks": [
+    {
+      "name": "Cuff_BoneBand1.L",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand2.L",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand1.R",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    },
+    {
+      "name": "Cuff_BoneBand2.R",
+      "all_surface_samples_hit": true,
+      "studs": 8
+    }
+  ],
+  "lava_projection_checks": [
+    {
+      "name": "Shoulder.L",
+      "valid_rows": 66,
+      "rows": 66
+    },
+    {
+      "name": "ShoulderFork.L",
+      "valid_rows": 27,
+      "rows": 27
+    },
+    {
+      "name": "Foreleg.L",
+      "valid_rows": 46,
+      "rows": 46
+    },
+    {
+      "name": "Haunch.L",
+      "valid_rows": 67,
+      "rows": 67
+    },
+    {
+      "name": "HaunchFork.L",
+      "valid_rows": 28,
+      "rows": 28
+    },
+    {
+      "name": "Hock.L",
+      "valid_rows": 62,
+      "rows": 62
+    },
+    {
+      "name": "Flank.L",
+      "valid_rows": 107,
+      "rows": 107
+    },
+    {
+      "name": "FlankFork.L",
+      "valid_rows": 41,
+      "rows": 41
+    },
+    {
+      "name": "CurledTail.L",
+      "valid_rows": 288,
+      "rows": 288
+    },
+    {
+      "name": "TailFork1.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork2.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork3.L",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "Shoulder.R",
+      "valid_rows": 66,
+      "rows": 66
+    },
+    {
+      "name": "ShoulderFork.R",
+      "valid_rows": 27,
+      "rows": 27
+    },
+    {
+      "name": "Foreleg.R",
+      "valid_rows": 46,
+      "rows": 46
+    },
+    {
+      "name": "Haunch.R",
+      "valid_rows": 67,
+      "rows": 67
+    },
+    {
+      "name": "HaunchFork.R",
+      "valid_rows": 28,
+      "rows": 28
+    },
+    {
+      "name": "Hock.R",
+      "valid_rows": 62,
+      "rows": 62
+    },
+    {
+      "name": "Flank.R",
+      "valid_rows": 107,
+      "rows": 107
+    },
+    {
+      "name": "FlankFork.R",
+      "valid_rows": 41,
+      "rows": 41
+    },
+    {
+      "name": "CurledTail.R",
+      "valid_rows": 288,
+      "rows": 288
+    },
+    {
+      "name": "TailFork1.R",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork2.R",
+      "valid_rows": 7,
+      "rows": 7
+    },
+    {
+      "name": "TailFork3.R",
+      "valid_rows": 7,
+      "rows": 7
+    }
+  ],
+  "components": [
+    {
+      "name": "Body_FelineTorsoAndNeck",
+      "region": "body"
+    },
+    {
+      "name": "Foreleg_Upper.L",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Foreleg_Lower.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Forepaw_PadAndFourToes.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw1.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw2.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw3.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Forepaw_Claw4.L",
+      "region": "fore_paw.L"
+    },
+    {
+      "name": "Hindleg_Thigh.L",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Hindleg_HockAndShin.L",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Hindpaw_PadAndFourToes.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw1.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw2.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw3.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Hindpaw_Claw4.L",
+      "region": "hind_paw.L"
+    },
+    {
+      "name": "Foreleg_Upper.R",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Foreleg_Lower.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Forepaw_PadAndFourToes.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw1.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw2.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw3.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Forepaw_Claw4.R",
+      "region": "fore_paw.R"
+    },
+    {
+      "name": "Hindleg_Thigh.R",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Hindleg_HockAndShin.R",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Hindpaw_PadAndFourToes.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw1.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw2.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw3.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Hindpaw_Claw4.R",
+      "region": "hind_paw.R"
+    },
+    {
+      "name": "Spine_Dorsal01",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal02",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal03",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal04",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal05",
+      "region": "body"
+    },
+    {
+      "name": "Spine_Dorsal06",
+      "region": "body"
+    },
+    {
+      "name": "Tail_LongCurledBody",
+      "region": "tail"
+    },
+    {
+      "name": "Tail_RoundedTip",
+      "region": "tail"
+    },
+    {
+      "name": "Head_SkullAndUpperJaw",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownSpike.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.R",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownSpike.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CentralCrownSpike",
+      "region": "head"
+    },
+    {
+      "name": "Head_NasalCavity",
+      "region": "head"
+    },
+    {
+      "name": "Head_PurpleForeheadCrest",
+      "region": "head"
+    },
+    {
+      "name": "Ear_PointedOuter.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_CrimsonInterior.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperSaber.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_PointedOuter.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_CrimsonInterior.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperSaber.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_LowerJaw",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_DeepGullet",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_CurvedLining",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_Tongue",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Cuff_BoneBand1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_3.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_4.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_5.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_6.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_7.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud1_8.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_BoneBand2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_1.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_2.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_3.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_4.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_5.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_6.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_7.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_Stud2_8.L",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Cuff_BoneBand1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_3.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_4.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_5.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_6.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_7.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud1_8.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_BoneBand2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_1.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_2.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_3.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_4.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_5.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_6.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_7.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Cuff_Stud2_8.R",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Shoulder.L_ScarletEdge",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_Orange",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_GoldCore",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_ScarletEdge",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_Orange",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_ShoulderFork.L_GoldCore",
+      "region": "fore_upper.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_ScarletEdge",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_Orange",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Foreleg.L_GoldCore",
+      "region": "fore_lower.L"
+    },
+    {
+      "name": "Lava_Haunch.L_ScarletEdge",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Haunch.L_Orange",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Haunch.L_GoldCore",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_ScarletEdge",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_Orange",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_HaunchFork.L_GoldCore",
+      "region": "hind_upper.L"
+    },
+    {
+      "name": "Lava_Hock.L_ScarletEdge",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Hock.L_Orange",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Hock.L_GoldCore",
+      "region": "hind_lower.L"
+    },
+    {
+      "name": "Lava_Flank.L_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.L_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.L_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.L_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_CurledTail.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.L_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_Shoulder.R_ScarletEdge",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_Orange",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_GoldCore",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_ScarletEdge",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_Orange",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_GoldCore",
+      "region": "fore_upper.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_ScarletEdge",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_Orange",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Foreleg.R_GoldCore",
+      "region": "fore_lower.R"
+    },
+    {
+      "name": "Lava_Haunch.R_ScarletEdge",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Haunch.R_Orange",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Haunch.R_GoldCore",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_ScarletEdge",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_Orange",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_HaunchFork.R_GoldCore",
+      "region": "hind_upper.R"
+    },
+    {
+      "name": "Lava_Hock.R_ScarletEdge",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Hock.R_Orange",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Hock.R_GoldCore",
+      "region": "hind_lower.R"
+    },
+    {
+      "name": "Lava_Flank.R_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.R_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Flank.R_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_FlankFork.R_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_CurledTail.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_CurledTail.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork1.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork2.R_GoldCore",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_ScarletEdge",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_Orange",
+      "region": "tail"
+    },
+    {
+      "name": "Lava_TailFork3.R_GoldCore",
+      "region": "tail"
+    }
+  ],
+  "source_meshes": 193,
+  "export_meshes": 16,
+  "source_triangles": 371844,
+  "export_triangles": 371844,
+  "dimensions_m": [
+    0.8398089408874512,
+    2.407026171684265,
+    1.4448398351669312
+  ],
+  "bounds_m": [
+    [
+      -0.4199044704437256,
+      -0.9412626028060913,
+      0.0
+    ],
+    [
+      0.4199044704437256,
+      1.4657635688781738,
+      1.4448398351669312
+    ]
+  ],
+  "export_groups": {
+    "body": "SoulCat_body",
+    "fore_lower.L": "SoulCat_fore_lower_L",
+    "fore_lower.R": "SoulCat_fore_lower_R",
+    "fore_paw.L": "SoulCat_fore_paw_L",
+    "fore_paw.R": "SoulCat_fore_paw_R",
+    "fore_upper.L": "SoulCat_fore_upper_L",
+    "fore_upper.R": "SoulCat_fore_upper_R",
+    "head": "SoulCat_head",
+    "hind_lower.L": "SoulCat_hind_lower_L",
+    "hind_lower.R": "SoulCat_hind_lower_R",
+    "hind_paw.L": "SoulCat_hind_paw_L",
+    "hind_paw.R": "SoulCat_hind_paw_R",
+    "hind_upper.L": "SoulCat_hind_upper_L",
+    "hind_upper.R": "SoulCat_hind_upper_R",
+    "jaw": "SoulCat_jaw",
+    "tail": "SoulCat_tail"
+  },
+  "closed_solids_checked": 120,
+  "degenerate_cleanup": [],
+  "dental_refinement": "Premolars seated beneath maxilla"
+}

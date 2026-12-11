@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "reopenedFile": "deaths-bungalow.blend",
+  "hub": "deaths-bungalow",
+  "zones": 5,
+  "requiredCollections": [
+    "Bungalow_Roof",
+    "Porch_Roof",
+    "Bungalow_Interior",
+    "Upgrade_Stonework",
+    "Upgrade_Anvil",
+    "Vendor_Roof",
+    "Memory_Board",
+    "Portal_Magic",
+    "Dock_Planks",
+    "Palms",
+    "Tropical_Plants",
+    "Ocean",
+    "Backdrop_Volcano"
+  ],
+  "editableTextObjects": 10,
+  "fullRoofRetained": true,
+  "cameras": 4,
+  "nativeCoordinates": "Z-up meters"
+}

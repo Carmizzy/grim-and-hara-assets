@@ -1,0 +1,37 @@
+{
+  "asset": "Red Soul Goblin",
+  "unchanged_source_geometry_and_UV_meshes": 132,
+  "pose_preserved_within": 1e-06,
+  "source_triangles": 235526,
+  "export_meshes": 16,
+  "export_triangles": 235524,
+  "dimensions_m": [
+    1.282248854637146,
+    0.6092604994773865,
+    1.4608311653137207
+  ],
+  "armatures": 0,
+  "uv_meshes": 16,
+  "degenerate_triangles": 0,
+  "eye_colors_verified": true,
+  "palette_materials_verified": 12,
+  "source_and_export_jaw_motion_passed": true,
+  "hand_cast_origin_verified": true,
+  "casting_hand": "Left raised palm",
+  "palm_marker_follows_source_hand_controller": true,
+  "palm_marker_follows_exported_hand_mesh": true,
+  "palm_marker_independent_of_jaw": true,
+  "no_mouth_launch_marker": true,
+  "projectile_meshes": 7,
+  "projectile_triangles": 6264,
+  "projectile_copy_matches": true,
+  "preview_starts_at_palm_marker": true,
+  "preview_launch_direction_verified": true,
+  "engine_attack_logic_included": false,
+  "files_sha256": {
+    "Soul_Goblin_Red.blend": "6aa3cfdec6c7c5245b988e0ddf7b3c90d90650af447323cb67f94ee8c18bbe7b",
+    "Soul_Goblin_Red.glb": "6a206b720540bf5897702fb0d33cf0e08be03656504b11d1f87f15ca3f7746c3",
+    "Soul_Goblin_Red_Fireball.glb": "8880c2e7d165244175d3a9b2b34dfae16bb7d1014f0148b7e9c49cedf95a789c",
+    "Soul_Goblin_Red_Attack_Preview.blend": "b4f173cd7ca17cb9ee2dad1c19bedb0a4c1b7c437a3caf9154e594a4ad8690ca"
+  }
+}

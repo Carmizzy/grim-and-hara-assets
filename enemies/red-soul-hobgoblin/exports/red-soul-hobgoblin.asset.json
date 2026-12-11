@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "red-soul-hobgoblin",
+  "variant": "firecaster",
+  "units": "meters",
+  "nativeCoordinates": "Z-up, forward -Y, right-handed",
+  "exportCoordinates": "Y-up, forward +Z, right-handed",
+  "conversion": "[x, y, z] -> [x, z, -y]",
+  "assets": {
+    "rigged": "red-soul-hobgoblin-rigged.glb",
+    "staticReleasePose": "red-soul-hobgoblin-static.glb",
+    "projectile": "hobgoblin-fireball.glb",
+    "castingDemo": "red-soul-hobgoblin-casting-demo.glb"
+  },
+  "cast": {
+    "animation": "Fireball_Cast",
+    "fps": 30,
+    "frameStart": 1,
+    "frameEnd": 60,
+    "releaseFrame": 24,
+    "releaseTimeSeconds": 0.7666666666666667,
+    "socket": "Fireball_Socket",
+    "socketBone": "hand_L",
+    "socketLocalForwardBlender": [
+      0,
+      -1,
+      0
+    ],
+    "releasePositionExport": [
+      0.9769033193588257,
+      2.2552285194396973,
+      1.1030454635620117
+    ],
+    "projectileOrigin": "Core center at local origin; fire tail points opposite local forward",
+    "coreRadiusMeters": 0.25
+  },
+  "notes": [
+    "Separate derivative variant; original source is not edited.",
+    "Crouched base stance remains the bind pose; Blender opens at release frame 24.",
+    "Rigged export has the casting animation and launch marker, but no visible projectile.",
+    "Standalone projectile can be spawned by the engine at the hand marker.",
+    "Casting-demo GLB includes a moving projectile for visual demonstration only.",
+    "Damage, targeting, collision, cooldown and enemy AI must be connected in the custom engine.",
+    "Mesh and starter deform rig inherit the base character topology; not a finished production animation control rig."
+  ]
+}

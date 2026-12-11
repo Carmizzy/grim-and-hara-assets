@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "reopenedBlend": "soul-hobgoblin.blend",
+  "requiredCollections": [
+    "Body",
+    "Bone_Mask",
+    "Soul_Eyes",
+    "Head_Horns",
+    "Crimson_Mane",
+    "Back_Spines",
+    "Tattered_Loincloth",
+    "Hand_Claws_L",
+    "Hand_Claws_R",
+    "Foot_Claws_L",
+    "Foot_Claws_R",
+    "Forearm_Wraps_L",
+    "Forearm_Wraps_R"
+  ],
+  "meshes": 65,
+  "bones": 28,
+  "weightedVertices": 53987,
+  "maxWeightSumError": 4.470348358154297e-08,
+  "temporaryForearmPoseMovedVertices": 7702,
+  "restPoseRestored": true,
+  "heightMeters": 2.753,
+  "cameras": 3
+}

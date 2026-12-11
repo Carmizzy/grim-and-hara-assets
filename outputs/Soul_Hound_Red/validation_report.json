@@ -1,0 +1,38 @@
+{
+  "asset": "Red Soul Hound",
+  "unchanged_source_meshes_verified": 161,
+  "source_triangles": 502476,
+  "export_meshes": 16,
+  "export_triangles": 502476,
+  "dimensions_m": [
+    0.8991772532463074,
+    2.3750616312026978,
+    1.5864523649215698
+  ],
+  "uv_meshes": 16,
+  "degenerate_triangles": 0,
+  "armatures": 0,
+  "eye_vertex_colors_verified": true,
+  "source_and_export_jaw_motion_passed": true,
+  "muzzle_position_and_direction_passed": true,
+  "muzzle_stays_with_head_during_jaw_rotation": true,
+  "projectile_meshes": 7,
+  "projectile_triangles": 6264,
+  "projectile_source": "Approved red Soul Bat fireball",
+  "projectile_copy_hash_matches": true,
+  "attack_preview_launch_motion_passed": true,
+  "engine_attack_logic_included": false,
+  "files_sha256": {
+    "Soul_Hound_Red.blend": "ee417e574c19a34333b01d0f8377966683875b0855dc2e2c929bd3dc6e3af262",
+    "Soul_Hound_Red.glb": "8f731682a6d1acac6aeb5810f18675c0dd17cd74f069e2010ac46f03b1758974",
+    "Soul_Hound_Red_Fireball.glb": "8880c2e7d165244175d3a9b2b34dfae16bb7d1014f0148b7e9c49cedf95a789c",
+    "Soul_Hound_Red_Attack_Preview.blend": "e3450bbc454a7aafd066c6ea2667308e30f6670c6a54de970eb20cb4d32fd01d"
+  },
+  "export_material_colors_verified": true,
+  "export_material_factor_corrections": [
+    "Red Soul Hound | crimson plum crown",
+    "Red Soul Hound | scarlet fissure edge.001"
+  ],
+  "export_binary_geometry_unchanged": true,
+  "glb_roundtrip_render": "Soul_Hound_Red_GLB_Check.png"
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "rigged": {
+    "bytes": 3073196,
+    "triangles": 103992,
+    "skinVertices": 54823,
+    "animations": [
+      "Fireball_Cast"
+    ]
+  },
+  "demo": {
+    "bytes": 3205544,
+    "triangles": 110452,
+    "skinVertices": 54823,
+    "animations": [
+      "Fireball_Cast"
+    ]
+  },
+  "static": {
+    "bytes": 1920020,
+    "triangles": 103992,
+    "skinVertices": 0,
+    "animations": []
+  },
+  "projectile": {
+    "bytes": 124324,
+    "triangles": 6460,
+    "skinVertices": 0,
+    "animations": []
+  },
+  "releaseTimeSeconds": 0.7666666666666667,
+  "releasePositionExport": [
+    0.9769033193588257,
+    2.2552285194396973,
+    1.1030454635620117
+  ],
+  "projectileTravelMeters": 8.460000038146973,
+  "checks": [
+    "GLB headers/chunks",
+    "self-contained assets",
+    "finite vertices and transforms",
+    "valid indices",
+    "normalized skin weights",
+    "valid joints and inverse binds",
+    "finite animation samples",
+    "increasing animation times",
+    "Fireball_Cast clip",
+    "hand socket present",
+    "projectile excluded from enemy-only export",
+    "release time and position match",
+    "projectile flight along +Z",
+    "projectile at local origin",
+    "static snapshots contain no animations"
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "asset": "Soul Goblin",
+  "rigged": false,
+  "pose": "Approved crouched concept pose, lowered right hand and raised left claw hand",
+  "reference": "Approved_Reference.png",
+  "full_resolution_reference": "Concept_FullResolution.png",
+  "coordinates": "Z up, front -Y, meters",
+  "floor_alignment_shift_m": 0.006013736128807068,
+  "pivots_m": {
+    "body": [
+      0,
+      0.025,
+      0.673986263871193
+    ],
+    "pelvis": [
+      0,
+      0.044,
+      0.4879862638711929
+    ],
+    "upper_arm.L": [
+      0.15600000321865082,
+      0.004999999888241291,
+      0.8219862729310989
+    ],
+    "forearm.L": [
+      0.3019999861717224,
+      0.017999999225139618,
+      0.7239862829446793
+    ],
+    "hand.L": [
+      0.3889999985694885,
+      -0.054999999701976776,
+      0.8239862471818924
+    ],
+    "thigh.L": [
+      0.1080000028014183,
+      0.04699999839067459,
+      0.48198626935482025
+    ],
+    "shin.L": [
+      0.3240000009536743,
+      -0.02500000037252903,
+      0.44298626482486725
+    ],
+    "foot.L": [
+      0.28999999165534973,
+      0.04899999871850014,
+      0.10098626464605331
+    ],
+    "upper_arm.R": [
+      -0.15600000321865082,
+      0.004999999888241291,
+      0.8219862729310989
+    ],
+    "forearm.R": [
+      -0.27799999713897705,
+      0.02800000086426735,
+      0.5959862619638443
+    ],
+    "hand.R": [
+      -0.35499998927116394,
+      -0.017000000923871994,
+      0.40798626840114594
+    ],
+    "thigh.R": [
+      -0.1080000028014183,
+      0.04699999839067459,
+      0.48198626935482025
+    ],
+    "shin.R": [
+      -0.25200000405311584,
+      -0.003000000026077032,
+      0.27998627722263336
+    ],
+    "foot.R": [
+      -0.2800000011920929,
+      0.029999999329447746,
+      0.09698626399040222
+    ],
+    "head": [
+      0,
+      -0.02,
+      0.9989862638711928
+    ],
+    "jaw": [
+      0,
+      -0.086,
+      1.0229862638711928
+    ]
+  },
+  "jaw_hinge_world_m": [
+    0.008043376728892326,
+    -0.08550804853439331,
+    1.0229862928390503
+  ],
+  "jaw_motion_test_passed": true,
+  "head_turn_degrees": 7,
+  "digits_per_hand": "Three long fingers and an opposed thumb",
+  "wrap_projection_checks": [
+    {
+      "name": "Wrap_Spiral.L",
+      "all_surface_samples_hit": true,
+      "rows": 168
+    },
+    {
+      "name": "Wrap_WristCuff.L",
+      "all_surface_samples_hit": true,
+      "rows": 65
+    },
+    {
+      "name": "Wrap_UpperCuff.L",
+      "all_surface_samples_hit": true,
+      "rows": 65
+    },
+    {
+      "name": "Wrap_Spiral.R",
+      "all_surface_samples_hit": true,
+      "rows": 227
+    },
+    {
+      "name": "Wrap_WristCuff.R",
+      "all_surface_samples_hit": true,
+      "rows": 65
+    },
+    {
+      "name": "Wrap_UpperCuff.R",
+      "all_surface_samples_hit": true,
+      "rows": 65
+    }
+  ],
+  "lava_projection_checks": [
+    {
+      "name": "Chest",
+      "valid_rows": 41,
+      "rows": 41
+    },
+    {
+      "name": "Abdomen",
+      "valid_rows": 11,
+      "rows": 11
+    },
+    {
+      "name": "Shoulder.R",
+      "valid_rows": 31,
+      "rows": 31
+    },
+    {
+      "name": "ShoulderFork.R",
+      "valid_rows": 9,
+      "rows": 9
+    },
+    {
+      "name": "Shoulder.L",
+      "valid_rows": 29,
+      "rows": 29
+    }
+  ],
+  "components": [
+    {
+      "name": "Body_TorsoAndNeck",
+      "region": "body"
+    },
+    {
+      "name": "Body_Pelvis",
+      "region": "pelvis"
+    },
+    {
+      "name": "Arm_Upper.L",
+      "region": "upper_arm.L"
+    },
+    {
+      "name": "Arm_Forearm.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Hand_Palm.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Hand_WristBridge.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Hand_Index.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Claw_Index.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Hand_Middle.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Claw_Middle.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Hand_Outer.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Claw_Outer.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Hand_Thumb.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Claw_Thumb.L",
+      "region": "hand.L"
+    },
+    {
+      "name": "Arm_ElbowSpur.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Leg_Thigh.L",
+      "region": "thigh.L"
+    },
+    {
+      "name": "Leg_Shin.L",
+      "region": "shin.L"
+    },
+    {
+      "name": "Foot_PadAndToes.L",
+      "region": "foot.L"
+    },
+    {
+      "name": "Foot_Claw1.L",
+      "region": "foot.L"
+    },
+    {
+      "name": "Foot_Claw2.L",
+      "region": "foot.L"
+    },
+    {
+      "name": "Foot_Claw3.L",
+      "region": "foot.L"
+    },
+    {
+      "name": "Arm_Upper.R",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Arm_Forearm.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Hand_Palm.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Hand_WristBridge.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Hand_Index.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Claw_Index.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Hand_Middle.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Claw_Middle.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Hand_Outer.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Claw_Outer.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Hand_Thumb.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Claw_Thumb.R",
+      "region": "hand.R"
+    },
+    {
+      "name": "Arm_ElbowSpur.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Leg_Thigh.R",
+      "region": "thigh.R"
+    },
+    {
+      "name": "Leg_Shin.R",
+      "region": "shin.R"
+    },
+    {
+      "name": "Foot_PadAndToes.R",
+      "region": "foot.R"
+    },
+    {
+      "name": "Foot_Claw1.R",
+      "region": "foot.R"
+    },
+    {
+      "name": "Foot_Claw2.R",
+      "region": "foot.R"
+    },
+    {
+      "name": "Foot_Claw3.R",
+      "region": "foot.R"
+    },
+    {
+      "name": "Body_ShoulderMane.L",
+      "region": "body"
+    },
+    {
+      "name": "Body_ShoulderMane.R",
+      "region": "body"
+    },
+    {
+      "name": "Body_NeckMane",
+      "region": "body"
+    },
+    {
+      "name": "Head_SkullAndUpperJaw",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownHorn.L",
+      "region": "head"
+    },
+    {
+      "name": "Eye_DeepSocket.R",
+      "region": "head"
+    },
+    {
+      "name": "Eye_MoltenSoul.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CheekFlare.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_SweptCrownHorn.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_CentralCrownHorn",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.L",
+      "region": "head"
+    },
+    {
+      "name": "Head_AngryBrow.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_NasalCavity",
+      "region": "head"
+    },
+    {
+      "name": "Head_PurpleForeheadCrest",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Base.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_OuterVolume.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RedInterior.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Cartilage1.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Cartilage2.L",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Base.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_OuterVolume.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RedInterior.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_RaisedRim.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Cartilage1.R",
+      "region": "head"
+    },
+    {
+      "name": "Ear_Cartilage2.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperCanine.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.L",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperCanine.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor2.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperIncisor3.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar1.R",
+      "region": "head"
+    },
+    {
+      "name": "Tooth_UpperPremolar2.R",
+      "region": "head"
+    },
+    {
+      "name": "Head_LowerJaw",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_DeepGullet",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_CurvedLining",
+      "region": "jaw"
+    },
+    {
+      "name": "Mouth_Tongue",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.L",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerIncisor3.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerCornerFang.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar1.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Tooth_LowerPremolar2.R",
+      "region": "jaw"
+    },
+    {
+      "name": "Wrap_Spiral.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Wrap_EdgeStitch.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Wrap_WristCuff.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Wrap_UpperCuff.L",
+      "region": "forearm.L"
+    },
+    {
+      "name": "Wrap_Spiral.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Wrap_EdgeStitch.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Wrap_WristCuff.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Wrap_UpperCuff.R",
+      "region": "forearm.R"
+    },
+    {
+      "name": "Clothing_LeatherBelt",
+      "region": "pelvis"
+    },
+    {
+      "name": "Clothing_TornFrontPanel",
+      "region": "pelvis"
+    },
+    {
+      "name": "Clothing_SideRags.L",
+      "region": "pelvis"
+    },
+    {
+      "name": "Clothing_SideRags.R",
+      "region": "pelvis"
+    },
+    {
+      "name": "Clothing_TornBackPanel",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullBuckle",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullSocket.L",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullSocket.R",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullNose",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullTooth1",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullTooth2",
+      "region": "pelvis"
+    },
+    {
+      "name": "Belt_SkullTooth3",
+      "region": "pelvis"
+    },
+    {
+      "name": "Lava_Chest_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Chest_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Chest_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Abdomen_ScarletEdge",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Abdomen_Orange",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Abdomen_GoldCore",
+      "region": "body"
+    },
+    {
+      "name": "Lava_Shoulder.R_ScarletEdge",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_Orange",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_Shoulder.R_GoldCore",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_ScarletEdge",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_Orange",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_ShoulderFork.R_GoldCore",
+      "region": "upper_arm.R"
+    },
+    {
+      "name": "Lava_Shoulder.L_ScarletEdge",
+      "region": "upper_arm.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_Orange",
+      "region": "upper_arm.L"
+    },
+    {
+      "name": "Lava_Shoulder.L_GoldCore",
+      "region": "upper_arm.L"
+    }
+  ],
+  "source_meshes": 132,
+  "export_meshes": 16,
+  "source_triangles": 235526,
+  "export_triangles": 235524,
+  "dimensions_m": [
+    1.282248854637146,
+    0.6092604994773865,
+    1.4608311653137207
+  ],
+  "bounds_m": [
+    [
+      -0.6446474194526672,
+      -0.29310232400894165,
+      0.0
+    ],
+    [
+      0.6376014351844788,
+      0.3161581754684448,
+      1.4608311653137207
+    ]
+  ],
+  "export_groups": {
+    "body": "SoulGoblin_body",
+    "foot.L": "SoulGoblin_foot_L",
+    "foot.R": "SoulGoblin_foot_R",
+    "forearm.L": "SoulGoblin_forearm_L",
+    "forearm.R": "SoulGoblin_forearm_R",
+    "hand.L": "SoulGoblin_hand_L",
+    "hand.R": "SoulGoblin_hand_R",
+    "head": "SoulGoblin_head",
+    "jaw": "SoulGoblin_jaw",
+    "pelvis": "SoulGoblin_pelvis",
+    "shin.L": "SoulGoblin_shin_L",
+    "shin.R": "SoulGoblin_shin_R",
+    "thigh.L": "SoulGoblin_thigh_L",
+    "thigh.R": "SoulGoblin_thigh_R",
+    "upper_arm.L": "SoulGoblin_upper_arm_L",
+    "upper_arm.R": "SoulGoblin_upper_arm_R"
+  },
+  "closed_solids_checked": 116,
+  "degenerate_cleanup": []
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "arenaDiameterMeters": 72,
+  "floorAreaSquareMeters": 4071.5,
+  "visual": {
+    "bytes": 24626644,
+    "triangles": 433956,
+    "vertices": 899528
+  },
+  "collision": {
+    "bytes": 186468,
+    "triangles": 3660
+  },
+  "markers": 12,
+  "enemyStarts": 8,
+  "obstacles": 28,
+  "checks": [
+    "GLB2 header/chunks",
+    "accessor bounds",
+    "finite vertex values",
+    "valid triangle indices",
+    "large-model triangle budget",
+    "72 meter diameter",
+    "no external buffers or images",
+    "marker axis agreement",
+    "spawn clearance",
+    "cutaway/roof metadata",
+    "Blender source signature"
+  ]
+}

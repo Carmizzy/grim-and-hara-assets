@@ -1,0 +1,1 @@
+{"name":"grim-and-hara-the-cell","private":true,"type":"module","scripts":{"start":"node preview/server.mjs","build":"node preview/build-standalone.mjs","test":"node --test tests/*.test.mjs","verify":"node tests/verify-assets.mjs"}}

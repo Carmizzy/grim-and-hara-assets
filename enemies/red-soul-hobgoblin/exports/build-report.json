@@ -1,0 +1,19 @@
+{
+  "asset": "red-soul-hobgoblin",
+  "variant": "firecaster",
+  "derivedFrom": "soul-hobgoblin",
+  "baseSourceSHA256": "da21901ccbbde0ad2d6fa7adcfa3de4b89b1e99e28b78c80180e2fd6bc5393b6",
+  "characterTriangles": 103992,
+  "projectileTriangles": 6460,
+  "bones": 28,
+  "characterMeshObjects": 65,
+  "projectileMeshObjects": 5,
+  "fps": 30,
+  "frameStart": 1,
+  "frameEnd": 60,
+  "releaseFrame": 24,
+  "releaseTimeSeconds": 0.7666666666666667,
+  "animation": "Fireball_Cast",
+  "heightMeters": 2.753,
+  "blenderVersion": "4.4.0"
+}
